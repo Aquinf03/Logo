@@ -89,3 +89,8 @@ Badges from the Aquin platform features. Available in 3 sizes: `32`, `64`, `128`
 | **saes**                | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_saes_32.png)`              | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_saes_64.png)`              | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_saes_128.png)`              |
 | **simulate**            | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_simulate_32.png)`          | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_simulate_64.png)`          | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_simulate_128.png)`          |
 | **training_diff**       | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_training_diff_32.png)`     | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_training_diff_64.png)`     | `![](https://raw.githubusercontent.com/Aquinf03/badges/main/icons/aquin_training_diff_128.png)`     |
+
+
+---
+
+* [Go back](../README.md)
